@@ -1,0 +1,90 @@
+.shimmer-back-button,
+.shimmer-flag,
+.shimmer-title,
+.shimmer-line,
+.shimmer-border-title,
+.shimmer-border-btn {
+  background: linear-gradient(
+    90deg,
+    #ececec 25%,
+    #f5f5f5 50%,
+    #ececec 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+  border-radius: 4px;
+}
+
+.shimmer-back-button {
+  width: 110px;
+  height: 40px;
+  margin-bottom: 70px;
+}
+
+.shimmer-flag {
+  width: 560px;
+  height: 350px;
+}
+
+.shimmer-title {
+  width: 220px;
+  height: 36px;
+  margin-bottom: 30px;
+}
+
+.details-text {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 16px 60px;
+}
+
+.shimmer-line {
+  width: 220px;
+  height: 18px;
+}
+
+.border-countries {
+  margin-top: 50px;
+}
+
+.shimmer-border-title {
+  width: 160px;
+  height: 20px;
+  margin-bottom: 15px;
+}
+
+.shimmer-borders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.shimmer-border-btn {
+  width: 90px;
+  height: 32px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 940px) {
+  .shimmer-flag {
+    width: 100%;
+    height: 230px;
+  }
+
+  .details-text {
+    grid-template-columns: 1fr;
+  }
+
+  .shimmer-line {
+    width: 100%;
+  }
+}
